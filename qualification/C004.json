@@ -1,0 +1,77 @@
+{
+  "phase": "C004",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "method": "Execute exact C002 inline script with simulated DOM and SHA-256 adapter. Generate ten synthetic receipts using deterministic nonces. Independently flip each commitment bit in both manifest and corresponding reveal commitment, keeping nonce and response unchanged, forcing digest recomputation rather than simple manifest mismatch.",
+  "known_answer_tests": 2,
+  "synthetic_control": 1,
+  "mutation_rejections": 2560,
+  "total_checks": 2561,
+  "mutation_digest_calls": 14080,
+  "total_adapter_digest_calls": 14100,
+  "unexpected_acceptances": 0,
+  "observed_sessions": 0,
+  "results": [
+    {
+      "slot": "01",
+      "condition": "N",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "02",
+      "condition": "P",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "03",
+      "condition": "N",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "04",
+      "condition": "P",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "05",
+      "condition": "N",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "06",
+      "condition": "P",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "07",
+      "condition": "N",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "08",
+      "condition": "P",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "09",
+      "condition": "N",
+      "rejected": 256,
+      "unexpected": 0
+    },
+    {
+      "slot": "10",
+      "condition": "P",
+      "rejected": 256,
+      "unexpected": 0
+    }
+  ],
+  "authority": "HOLD"
+}
