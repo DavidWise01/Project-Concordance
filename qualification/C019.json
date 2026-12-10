@@ -1,0 +1,89 @@
+{
+  "phase": "C019",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "method": "Exact C002 inline scoring script executed with simulated DOM, SHA-256 and UTF-8 adapters and deterministic synthetic nonces. Enumerate every ten-slot single cycle anchored at zero-based slot 0, tails in lexicographic numeric order. Rotate response, nonce and commitment with matching manifest commitments; retain slot and condition identities. Assert uniqueness, ten moved payloads and manifest/reveal agreement. First failure terminates verification. Nine contiguous 40320-cycle blocks retain counts and SHA-256 of newline-delimited zero-based comma-separated cycle keys with trailing newline. Inventory hashes outside adapter calls; individual outcomes not separately stored.",
+  "known_answer_tests": 2,
+  "authentic_controls": 1,
+  "ten_slot_groups": 1,
+  "cycles_per_group": 362880,
+  "mixed_condition_rejections": 362880,
+  "cryptographic_identity_gate_rejections": 362880,
+  "mutation_rejections": 362880,
+  "total_checks": 362881,
+  "mutation_digest_calls": 362880,
+  "control_digest_calls": 10,
+  "total_adapter_digest_calls": 362900,
+  "inventory_hashes": 9,
+  "unexpected_acceptances": 0,
+  "observed_sessions": 0,
+  "inherited_single_cycle_total": 749193,
+  "combined_single_cycle_total": 1112073,
+  "remaining_nonidentity_multicycle_permutations": 2516726,
+  "blocks": [
+    {
+      "first_ordinal": 1,
+      "last_ordinal": 40320,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "4bed338b4f7457ba6ecf71e5d8abea8d1ae73d545e2c51db4f566f1e8d7cdf87"
+    },
+    {
+      "first_ordinal": 40321,
+      "last_ordinal": 80640,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "b9a4643c5dba613eca94a7bcde3ab8eaa7ae6a61e4c5b1311beaecb70df5114b"
+    },
+    {
+      "first_ordinal": 80641,
+      "last_ordinal": 120960,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "feb9a9731b2db34cc5add593e815c680f5ba409bf9e0538955ab77a920b5d21c"
+    },
+    {
+      "first_ordinal": 120961,
+      "last_ordinal": 161280,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "b199be8a098ff1ac1c4ed447ee7ab435aebdf0923cf531cb9628c2ad36b2f977"
+    },
+    {
+      "first_ordinal": 161281,
+      "last_ordinal": 201600,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "cf22b254644b8901a557c30046b9bd0769dbc8c1281d9d89f4629b3989f2cb0d"
+    },
+    {
+      "first_ordinal": 201601,
+      "last_ordinal": 241920,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "8b0c53de048289fa956c273f98385d7c540bf5d786bd274a37674d159f9ab39a"
+    },
+    {
+      "first_ordinal": 241921,
+      "last_ordinal": 282240,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "8bceb61bdc2b64791d153306a61c9fbd7eb1a8e872a0e1be87b6c0f4cc980450"
+    },
+    {
+      "first_ordinal": 282241,
+      "last_ordinal": 322560,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "0c2c88fe3e373d29be85669545027e72ebd034d2a99c9c7e7091e250f49bf62a"
+    },
+    {
+      "first_ordinal": 322561,
+      "last_ordinal": 362880,
+      "rejected": 40320,
+      "digest_calls": 40320,
+      "cycle_inventory_sha256": "a8ea6c597d3ac3652ab9605df0907d02c01f85600aa4b8457ba5c0e70bf0fe16"
+    }
+  ],
+  "authority": "HOLD"
+}
