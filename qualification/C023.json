@@ -1,0 +1,191 @@
+{
+  "phase": "C023",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "method": "Pinned C002 inline script with simulated DOM, SHA-256 and UTF-8 adapters and deterministic synthetic nonces. Enumerate all 945 perfect matchings by recursively pairing the smallest remaining slot with each other remaining slot in ascending order. Exchange response, nonce, commitment and matching manifest commitment in all five pairs; retain slot and condition. Assert uniqueness, ten moved payloads, manifest agreement and first altered receipt digest rejection. Nine contiguous 105-case blocks bind zero-based comma-separated pairs joined by semicolons, newline-delimited with trailing newline. Individual outcomes not stored. Cross-condition distribution checked by separate combinatorial formula.",
+  "known_answer_tests": 2,
+  "authentic_controls": 1,
+  "groups": 1,
+  "pairings_per_group": 945,
+  "cross_condition_pair_distribution": [
+    0,
+    225,
+    0,
+    600,
+    0,
+    120
+  ],
+  "expected_distribution": [
+    0,
+    225,
+    0,
+    600,
+    0,
+    120
+  ],
+  "mutation_rejections": 945,
+  "total_checks": 946,
+  "mutation_digest_calls": 945,
+  "total_adapter_digest_calls": 965,
+  "inventory_hashes": 9,
+  "unexpected_acceptances": 0,
+  "observed_sessions": 0,
+  "inherited_pure_transpositions": 8550,
+  "combined_pure_transpositions": 9495,
+  "blocks": [
+    {
+      "first_ordinal": 1,
+      "last_ordinal": 105,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        9,
+        0,
+        72,
+        0,
+        24
+      ],
+      "first_key": "0,1;2,3;4,5;6,7;8,9",
+      "last_key": "0,1;2,9;3,8;4,7;5,6",
+      "inventory_sha256": "b662c54fb2c85d42ee3d4de32f5d0d5d041883a860c3219141e75d612e914785"
+    },
+    {
+      "first_ordinal": 106,
+      "last_ordinal": 210,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        45,
+        0,
+        60,
+        0,
+        0
+      ],
+      "first_key": "0,2;1,3;4,5;6,7;8,9",
+      "last_key": "0,2;1,9;3,8;4,7;5,6",
+      "inventory_sha256": "b20f19cb98f47a29f40deb6e33f33455af4df6b2956a4832c0fda7b4e72ee7a3"
+    },
+    {
+      "first_ordinal": 211,
+      "last_ordinal": 315,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        9,
+        0,
+        72,
+        0,
+        24
+      ],
+      "first_key": "0,3;1,2;4,5;6,7;8,9",
+      "last_key": "0,3;1,9;2,8;4,7;5,6",
+      "inventory_sha256": "618be26b4e3d2fe646077ee9cbdc38d0ee71b3ebd3460a2b079f81fd30a881f3"
+    },
+    {
+      "first_ordinal": 316,
+      "last_ordinal": 420,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        45,
+        0,
+        60,
+        0,
+        0
+      ],
+      "first_key": "0,4;1,2;3,5;6,7;8,9",
+      "last_key": "0,4;1,9;2,8;3,7;5,6",
+      "inventory_sha256": "1aff21058f8ace81d0cdd95452af55816893361b8184a090a3871c5bb1ed5360"
+    },
+    {
+      "first_ordinal": 421,
+      "last_ordinal": 525,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        9,
+        0,
+        72,
+        0,
+        24
+      ],
+      "first_key": "0,5;1,2;3,4;6,7;8,9",
+      "last_key": "0,5;1,9;2,8;3,7;4,6",
+      "inventory_sha256": "7ab6ff65f95036defd3d468bb88fc948dd376caac335c516e7e7f258af190f0a"
+    },
+    {
+      "first_ordinal": 526,
+      "last_ordinal": 630,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        45,
+        0,
+        60,
+        0,
+        0
+      ],
+      "first_key": "0,6;1,2;3,4;5,7;8,9",
+      "last_key": "0,6;1,9;2,8;3,7;4,5",
+      "inventory_sha256": "1f566d7e1084ca1247640b713b2123737b99dc6e19f2d0f7abc999f461a7be0a"
+    },
+    {
+      "first_ordinal": 631,
+      "last_ordinal": 735,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        9,
+        0,
+        72,
+        0,
+        24
+      ],
+      "first_key": "0,7;1,2;3,4;5,6;8,9",
+      "last_key": "0,7;1,9;2,8;3,6;4,5",
+      "inventory_sha256": "9d4c1d4f261d003ee520ebdaa201b21774c62eac21f86bd911efc95f3997ea5c"
+    },
+    {
+      "first_ordinal": 736,
+      "last_ordinal": 840,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        45,
+        0,
+        60,
+        0,
+        0
+      ],
+      "first_key": "0,8;1,2;3,4;5,6;7,9",
+      "last_key": "0,8;1,9;2,7;3,6;4,5",
+      "inventory_sha256": "3aa86ab7283bcc662c3ece148227ce7d01d9a190f61c4d61d3d787146fabe51c"
+    },
+    {
+      "first_ordinal": 841,
+      "last_ordinal": 945,
+      "rejected": 105,
+      "digest_calls": 105,
+      "cross_condition_pair_distribution": [
+        0,
+        9,
+        0,
+        72,
+        0,
+        24
+      ],
+      "first_key": "0,9;1,2;3,4;5,6;7,8",
+      "last_key": "0,9;1,8;2,7;3,6;4,5",
+      "inventory_sha256": "b7acc0f22662f969426016b8c25c45b90a2fed22af0f0ee375c87b2b8584fd61"
+    }
+  ],
+  "authority": "HOLD"
+}
