@@ -1,0 +1,3143 @@
+{
+  "phase": "C012",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "method": "Exact C002 inline scoring script with simulated DOM, SHA-256 and UTF-8 adapters, deterministic synthetic nonces and unique synthetic responses 1 through 10. Rotate response, nonce and commitment in both cyclic directions for every unordered triple; rotate matching manifest commitments but retain original slots and conditions. Assert uniqueness and manifest/reveal agreement before scoring. Instrument digest calls to distinguish identity mismatch from earlier gates. First failure terminates each manifest verification.",
+  "known_answer_tests": 2,
+  "authentic_controls": 1,
+  "three_slot_groups": 120,
+  "cyclic_directions": 2,
+  "same_condition_rejections": 40,
+  "mixed_condition_rejections": 200,
+  "cryptographic_identity_gate_rejections": 240,
+  "mutation_rejections": 240,
+  "total_checks": 241,
+  "mutation_digest_calls": 660,
+  "control_digest_calls": 10,
+  "total_adapter_digest_calls": 680,
+  "unexpected_acceptances": 0,
+  "observed_sessions": 0,
+  "results": [
+    {
+      "slots": [
+        "01",
+        "02",
+        "03"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "03"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "04"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "04"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "05"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "05"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "02",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "04"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "04"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "05"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "05"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "05"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "05"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "07",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "07",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "07",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "07",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "07",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "07",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "08",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "08",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "08",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "08",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "04"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "04"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "05"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "05"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "05"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "05"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "07",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "07",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "07",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "07",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "07",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "07",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "08",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "08",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "08",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "08",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "05"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "05"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "07",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "07",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "07",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "07",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "07",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "07",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "08",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "08",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "08",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "08",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "06"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "06"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "07",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "07",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "07",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "07",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "07",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "07",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "08",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "08",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "08",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "08",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "07"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "07"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "07",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "07",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "07",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "07",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "07",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "07",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "08",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "08",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "08",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "08",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "07",
+        "08"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "07",
+        "08"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "07",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "07",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "07",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "07",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "08",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "08",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "08",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "08",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "08",
+        "09"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "08",
+        "09"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "08",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "08",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "08",
+        "09",
+        "10"
+      ],
+      "direction": 1,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 8,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "08",
+        "09",
+        "10"
+      ],
+      "direction": 2,
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 8,
+      "rejected": true
+    }
+  ],
+  "authority": "HOLD"
+}
