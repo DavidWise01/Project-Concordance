@@ -1,0 +1,104 @@
+{
+  "phase": "C003-R",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "correction": "Initialize nine DOM elements before invoking committed event handlers. Prior C003 failed before scoring.",
+  "method": "Exact inline C002 script executed via Function with simulated DOM, UTF-8 encoder, SHA-256 adapter and deterministic synthetic nonce generator. Not real browser or native WebCrypto qualification.",
+  "known_answer_tests": 2,
+  "synthetic_cases": 18,
+  "passed": 18,
+  "observed_sessions": 0,
+  "results": [
+    {
+      "name": "unanimous correct",
+      "pass": true,
+      "expected": "verified score"
+    },
+    {
+      "name": "unanimous incorrect",
+      "pass": true,
+      "expected": "verified score"
+    },
+    {
+      "name": "mixed and invalid",
+      "pass": true,
+      "expected": "verified score"
+    },
+    {
+      "name": "changed response",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "changed nonce",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "changed condition",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "changed reveal commitment",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "substituted manifest commitment",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "duplicate manifest slot",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "duplicate manifest commitment",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "duplicate reveal slot",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "missing reveal",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "missing commitment",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "unbalanced pair",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "out of range slot",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "malformed commitment",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "repeated nonce with recomputed commitment",
+      "pass": true,
+      "expected": "HOLD"
+    },
+    {
+      "name": "reordered reveals",
+      "pass": true,
+      "expected": "verified score"
+    }
+  ],
+  "authority": "HOLD"
+}
