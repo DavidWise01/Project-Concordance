@@ -1,0 +1,516 @@
+{
+  "phase": "C011",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "method": "Exact C002 inline scoring script with simulated DOM, SHA-256 and UTF-8 adapters, deterministic synthetic nonces and unique synthetic responses 1 through 10. Exchange response, nonce and commitment reciprocally between each unordered pair; exchange matching manifest commitments but retain original slots and conditions. Assert uniqueness and manifest/reveal agreement for all ten entries before scoring. Instrument digest calls to distinguish identity mismatch from earlier gates.",
+  "known_answer_tests": 2,
+  "authentic_controls": 1,
+  "same_condition_rejections": 20,
+  "cross_condition_rejections": 25,
+  "cryptographic_identity_gate_rejections": 45,
+  "mutation_rejections": 45,
+  "total_checks": 46,
+  "mutation_digest_calls": 165,
+  "control_digest_calls": 10,
+  "total_adapter_digest_calls": 185,
+  "unexpected_acceptances": 0,
+  "observed_sessions": 0,
+  "results": [
+    {
+      "slots": [
+        "01",
+        "02"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "03"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "04"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "05"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "06"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "07"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "08"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "09"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "01",
+        "10"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 1,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "03"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "04"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "05"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "06"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "07"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "08"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "09"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "02",
+        "10"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 2,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "04"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "05"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "06"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "07"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "08"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "09"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "03",
+        "10"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 3,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "05"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "06"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "07"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "08"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "09"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "04",
+        "10"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 4,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "06"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "07"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "08"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "09"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "05",
+        "10"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 5,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "07"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "08"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "09"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "06",
+        "10"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 6,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "08"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "09"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "07",
+        "10"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 7,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "08",
+        "09"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 8,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "08",
+        "10"
+      ],
+      "same_condition": true,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 8,
+      "rejected": true
+    },
+    {
+      "slots": [
+        "09",
+        "10"
+      ],
+      "same_condition": false,
+      "unique_commitments": 10,
+      "unique_nonces": 10,
+      "digest_calls": 9,
+      "rejected": true
+    }
+  ],
+  "authority": "HOLD"
+}
