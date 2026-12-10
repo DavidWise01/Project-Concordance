@@ -1,0 +1,122 @@
+{
+  "phase": "C009",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "method": "Exact C002 inline scoring script with simulated DOM, SHA-256 and UTF-8 adapters, deterministic synthetic nonces and unique synthetic responses 1 through 10. Substitute donor response, nonce and commitment into every destination slot, retaining destination condition, slot and original manifest. All off-diagonal cases rejected before affected receipt digest. Gate classification inferred from source short-circuit order and known fixture values. Diagonal repeats same valid manifest ten times.",
+  "known_answer_tests": 2,
+  "authentic_controls": 10,
+  "same_condition_rejections": 40,
+  "cross_condition_rejections": 50,
+  "duplicate_nonce_gate_rejections": 45,
+  "manifest_commitment_gate_rejections": 45,
+  "mutation_rejections": 90,
+  "total_checks": 100,
+  "mutation_digest_calls": 405,
+  "control_digest_calls": 100,
+  "total_adapter_digest_calls": 515,
+  "unexpected_acceptances": 0,
+  "observed_sessions": 0,
+  "results": [
+    {
+      "destination": "01",
+      "condition": "N",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 0,
+      "manifest_commitment_gate": 9,
+      "unexpected": 0
+    },
+    {
+      "destination": "02",
+      "condition": "P",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 1,
+      "manifest_commitment_gate": 8,
+      "unexpected": 0
+    },
+    {
+      "destination": "03",
+      "condition": "N",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 2,
+      "manifest_commitment_gate": 7,
+      "unexpected": 0
+    },
+    {
+      "destination": "04",
+      "condition": "P",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 3,
+      "manifest_commitment_gate": 6,
+      "unexpected": 0
+    },
+    {
+      "destination": "05",
+      "condition": "N",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 4,
+      "manifest_commitment_gate": 5,
+      "unexpected": 0
+    },
+    {
+      "destination": "06",
+      "condition": "P",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 5,
+      "manifest_commitment_gate": 4,
+      "unexpected": 0
+    },
+    {
+      "destination": "07",
+      "condition": "N",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 6,
+      "manifest_commitment_gate": 3,
+      "unexpected": 0
+    },
+    {
+      "destination": "08",
+      "condition": "P",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 7,
+      "manifest_commitment_gate": 2,
+      "unexpected": 0
+    },
+    {
+      "destination": "09",
+      "condition": "N",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 8,
+      "manifest_commitment_gate": 1,
+      "unexpected": 0
+    },
+    {
+      "destination": "10",
+      "condition": "P",
+      "authentic": 1,
+      "same_condition_rejected": 4,
+      "cross_condition_rejected": 5,
+      "duplicate_nonce_gate": 9,
+      "manifest_commitment_gate": 0,
+      "unexpected": 0
+    }
+  ],
+  "authority": "HOLD"
+}
