@@ -1,0 +1,100 @@
+{
+  "phase": "C006",
+  "source_commit": "322632ad0c91a7f125105f57784417c5440f5c26",
+  "source_blob": "90d93c8d62a495ec1ad98aabab5f2c0ab5324a2b",
+  "method": "Execute exact C002 inline script with simulated DOM and SHA-256 adapter. Generate ten synthetic receipts using deterministic nonces and ASCII strings 1 through 10. Independently XOR each original ASCII character code with each of eight bit masks; retain original manifest, nonce and commitment. High-bit flips produce Unicode code points U+0080 through U+00FF which encode as multiple UTF-8 bytes; these are response character-code mutations, not raw serialized UTF-8 byte flips.",
+  "known_answer_tests": 2,
+  "synthetic_control": 1,
+  "original_ascii_bytes": 11,
+  "mutation_rejections": 88,
+  "non_ascii_character_mutations": 11,
+  "ascii_character_mutations": 77,
+  "total_checks": 89,
+  "mutation_digest_calls": 520,
+  "total_adapter_digest_calls": 540,
+  "unexpected_acceptances": 0,
+  "observed_sessions": 0,
+  "results": [
+    {
+      "slot": "01",
+      "condition": "N",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "02",
+      "condition": "P",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "03",
+      "condition": "N",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "04",
+      "condition": "P",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "05",
+      "condition": "N",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "06",
+      "condition": "P",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "07",
+      "condition": "N",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "08",
+      "condition": "P",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "09",
+      "condition": "N",
+      "original_ascii_bytes": 1,
+      "rejected": 8,
+      "non_ascii_character_mutations": 1,
+      "unexpected": 0
+    },
+    {
+      "slot": "10",
+      "condition": "P",
+      "original_ascii_bytes": 2,
+      "rejected": 16,
+      "non_ascii_character_mutations": 2,
+      "unexpected": 0
+    }
+  ],
+  "authority": "HOLD"
+}
