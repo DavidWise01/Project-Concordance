@@ -1,0 +1,30 @@
+{
+  "phase": "RSI-005",
+  "source_commit": "68a1591f2a0bf9632e3fd7b2482e27e75807d3ff",
+  "baseline": "250b16aef807fc625830c7cfcf7f08341b683b9d",
+  "tests": [
+    "pinned fixture digest",
+    "before_write",
+    "partial_write",
+    "before_fsync",
+    "after_fsync",
+    "after_link",
+    "after_unlink",
+    "after_dirsync",
+    "normal commit",
+    "duplicate publication",
+    "rollback under new pin",
+    "missing checkpoint",
+    "missing file",
+    "corruption",
+    "nonextension",
+    "truncated record"
+  ],
+  "passed": 16,
+  "old_tip": "b47034afabdb3e45792b1ad05cdab618d9c1571cf31b90ceb388d88fde1a4500",
+  "new_tip": "26af3442ad560f0a5c5ad92325fb12be3667ab6090c7c8e1ea184c817d31427c",
+  "events": 9,
+  "history": 3,
+  "scope": "Native Python temporary filesystem tests; subprocess os._exit(73) at seven boundaries, not power-loss testing. Storage only, not semantic replay verification. New fixture appends a rejected duplicate stage event; no new admitted generation. Pin externally supplied, not independently retained or advanced. Competing branch reconciliation, path/schema hardening, durable replay integration and physical crash safety unverified.",
+  "authority": "HOLD"
+}
