@@ -1,0 +1,30 @@
+{
+  "phase": "RSI-019",
+  "seed": 19,
+  "inventories": 64,
+  "passed": 1544,
+  "receipt_positions": 63166,
+  "categories": {
+    "continuation": 4318,
+    "alternate_genesis": 16372,
+    "detached": 12528,
+    "competing": 24086
+  },
+  "retained_depths": {
+    "1": 155,
+    "2": 259,
+    "3": 325,
+    "4": 296,
+    "5": 225,
+    "6": 146,
+    "7": 89,
+    "8": 39,
+    "9": 7,
+    "10": 2,
+    "11": 1
+  },
+  "source_commit": "6cde461a914e42ee6014607470a502f9cc13cf96",
+  "dependencies": "PYTHONPATH=architecture/rsi-011:architecture/rsi-015:architecture/rsi-018 python architecture/rsi-019/test.py",
+  "scope": "All genesis-connected checkpoints in 64 generated synthetic inventories, not all possible graphs. Shared encoding and hashing; second classifier uses generated edges. No independent custody or authoritative checkpoint rotation.",
+  "authority": "HOLD"
+}
