@@ -1,0 +1,13 @@
+{
+  "phase": "RSI-018",
+  "passed": 64,
+  "receipt_positions": 2080,
+  "seed": 18,
+  "source_commits": [
+    "93ffd564a78393d7a25c2c5d14d70412b47cf9a5",
+    "013bb9f634b616aefb739515d946085fd657e63f"
+  ],
+  "dependencies": "PYTHONPATH=architecture/rsi-011:architecture/rsi-015 python architecture/rsi-018/test.py",
+  "scope": "Native Python 64 synthetic filesystem fixture comparisons. Both algorithms share receipt encoding and hash functions; mirror takes generated edge map, not independently authenticated disk records. Retained checkpoint always first observation; no multi-generation retained chain or competing-branch classification coverage. No independent custody or exhaustive graph proof.",
+  "authority": "HOLD"
+}
