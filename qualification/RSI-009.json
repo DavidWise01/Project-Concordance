@@ -1,0 +1,36 @@
+{
+  "phase": "RSI-009",
+  "passed": 22,
+  "accepted": 9,
+  "rejected": 13,
+  "tests": [
+    "integer",
+    "decimal",
+    "exponent",
+    "negative zero",
+    "rounded fraction",
+    "underflow",
+    "unsafe",
+    "safe max",
+    "safe min",
+    "duplicate",
+    "nested duplicate",
+    "escaped duplicate",
+    "order",
+    "nonfinite",
+    "surrogate",
+    "invalid UTF8",
+    "depth",
+    "capacity",
+    "huge exponent",
+    "nonascii key",
+    "zero exponent",
+    "unicode"
+  ],
+  "source_commits": [
+    "45b9417b7aa46d7348f5e4b7294d5e3574f583e9",
+    "b5a2d544f6f1fd02dba59ad6c3e8565d93b18f34"
+  ],
+  "scope": "Native Python 3.13.5, restricted raw JSON input. No JavaScript raw parser parity, historical integration, independent custody or exhaustive grammar/resource qualification. 65536 byte input ceiling; depth checked after parser; nonzero exponents with more than five significant digits rejected. Exact original bytes not retained by gate.",
+  "authority": "HOLD"
+}
