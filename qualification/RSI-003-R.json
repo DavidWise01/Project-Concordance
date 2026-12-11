@@ -1,0 +1,98 @@
+{
+  "phase": "RSI-003-R",
+  "baseline": "e721bed0faf993857154466c7ebb0b11484fec85",
+  "source_commit": "95c62871d60e2b16e037d32639048dfa32bc6942",
+  "tests": [
+    "genesis verification",
+    "stage",
+    "admit measured improvement",
+    "original failing fixture rejects",
+    "corrected second generation",
+    "chain verify",
+    "history tamper",
+    "rollback rejected by tip",
+    "wrong pin",
+    "reordered history",
+    "consumed id",
+    "rejected id consumed",
+    "stale predecessor",
+    "identity",
+    "invalid allocation",
+    "regression",
+    "no improvement",
+    "forged score ignored",
+    "authorization denial",
+    "callback reentrancy",
+    "callback exception halts",
+    "snapshot isolation",
+    "staging isolation",
+    "evidence tamper with rehash",
+    "combined capacity"
+  ],
+  "passed": 25,
+  "known_answer_tests": 2,
+  "history": [
+    {
+      "payload": [
+        "RSI-003/v1",
+        "Concordance/RSI/v1",
+        0,
+        null,
+        [
+          33,
+          33,
+          34
+        ],
+        [
+          16,
+          12,
+          6
+        ],
+        null
+      ],
+      "hash": "3912ae0586daa5a5240721131f151d3b07921c857430bd3c564c74dd34eb61b2"
+    },
+    {
+      "payload": [
+        "RSI-003/v1",
+        "Concordance/RSI/v1",
+        1,
+        "3912ae0586daa5a5240721131f151d3b07921c857430bd3c564c74dd34eb61b2",
+        [
+          32,
+          33,
+          35
+        ],
+        [
+          14,
+          10,
+          6
+        ],
+        "a"
+      ],
+      "hash": "0401cffe8ce87d3d2f1ae12c3ddfb8c1e0c6e53aa1f802baedbc53f967e4e354"
+    },
+    {
+      "payload": [
+        "RSI-003/v1",
+        "Concordance/RSI/v1",
+        2,
+        "0401cffe8ce87d3d2f1ae12c3ddfb8c1e0c6e53aa1f802baedbc53f967e4e354",
+        [
+          32,
+          32,
+          36
+        ],
+        [
+          14,
+          8,
+          6
+        ],
+        "b"
+      ],
+      "hash": "00bdb34f2209f80dba084277c953f56900a9a20598c9e3a015cc02c82aa50cb0"
+    }
+  ],
+  "scope": "In-memory synthetic fixed allocation loss suite, trusted digest and authorization adapters, externally supplied trusted tip required. Not real-world held-out evidence, persistent storage, signed approval or model improvement.",
+  "authority": "HOLD"
+}
