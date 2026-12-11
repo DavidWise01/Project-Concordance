@@ -1,0 +1,27 @@
+{
+  "phase": "RSI-020",
+  "nodes": 6,
+  "graphs": 5040,
+  "parity": 15120,
+  "detached_rejected": 15120,
+  "no_eligible": 720,
+  "depths": {
+    "1": 8028,
+    "2": 5104,
+    "3": 1665,
+    "4": 295,
+    "5": 27,
+    "6": 1
+  },
+  "categories": {
+    "retained": 24552,
+    "alternate_genesis": 25200,
+    "detached": 25200,
+    "continuation": 9432,
+    "competing": 6336
+  },
+  "source_commit": "fbba481b32345d1e47fd8b84ea3dee6581d68ec5",
+  "dependencies": "PYTHONPATH=architecture/rsi-011:architecture/rsi-015:architecture/rsi-018 python architecture/rsi-020/test.py",
+  "scope": "Native Python exhaustive ordered six-node graphs with one shared missing-ancestor sentinel. Two classifiers evaluated per checkpoint. Temporary filesystem, generated edge map for mirror, shared encoding/hash dependencies. No authoritative admission or independent custody.",
+  "authority": "HOLD"
+}
