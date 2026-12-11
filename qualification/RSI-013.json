@@ -1,0 +1,29 @@
+{
+  "phase": "RSI-013",
+  "passed": 13,
+  "tests": [
+    "authentic chain",
+    "exact byte budget",
+    "byte ceiling",
+    "record ceiling",
+    "rollback",
+    "invalid pin",
+    "missing ancestor",
+    "corrupted ancestor",
+    "invalid predecessor",
+    "forged cycle link",
+    "symlink ancestor",
+    "noncanonical ancestor",
+    "original restoration"
+  ],
+  "fixture_tip": "e4ec03351570484575da3ccc99438bb97ce070dda2a5d04d666aa902e4348262",
+  "serialized_bytes": 938,
+  "records": 3,
+  "source_commits": [
+    "b70b3804aeccfc26fa4a78cc7ae37509bb4d2952",
+    "493b03dd7587f20eac9e262f483bf864a1cf46f2"
+  ],
+  "dependencies": "Use custody.py and raw.py from architecture/rsi-011; pass qualification/RSI-011.json to test.py with PYTHONPATH pointing to architecture/rsi-011.",
+  "scope": "Actual native Python temporary filesystem, synthetic extension, caller-supplied retained pin. Forged cycle rejected by receipt verification, not isolated cycle guard. Aggregate limit counts accepted serialized bytes; one extra byte can be read to detect overflow. No independent custody, concurrent hostile filesystem or power-loss qualification.",
+  "authority": "HOLD"
+}
