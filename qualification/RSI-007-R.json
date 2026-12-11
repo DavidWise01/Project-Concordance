@@ -1,0 +1,33 @@
+{
+  "phase": "RSI-007-R",
+  "source_commit": "4bac3b7ddd848008db1f17613987b275ad76ef8c",
+  "python_baseline": "631a499f9d12d740790db107c4e37379c6233c55",
+  "javascript_baseline": "11f7142f06ccecbdf2ebccdb2264e029fe83f957",
+  "tests": [
+    "null",
+    "empty object",
+    "boolean",
+    "empty array",
+    "numeric identifier",
+    "invalid allocation",
+    "BMP Unicode identifier",
+    "65 supplementary-plane emoji",
+    "distinct branches",
+    "first branch",
+    "stale competing branch",
+    "retained original and winner"
+  ],
+  "passed": 12,
+  "checkpoint_parity": [
+    "7a526adeebc8b6fb07411a3bb8a8991d9389f6ee8458792e6aacdf5287163ce4",
+    "aa28bd22805f67fbe81e358997bb5cfc47f407dedb4205f1d19a1e9208e6b2fa",
+    "79c78fe08caee3b7c6805471f350b11f2e3acaccad0097c0beef8097d56f5288",
+    "8b61649c13e06fcc17e93e78fb15c8cd06ebe0c470aee76a8c02a40fc31e6fad",
+    "5cf8338325134df05267dac32825a2c10074adc52a6158a0d4b506ab434c06b3",
+    "5b44d58df8da4764e8a564bd8727b788f95a91f79a1150f6009c9d9ac06942d4",
+    "e255e662a1e27b5514c1a8e4fbd0f50206feb1049e61007abb48b766655b7b9b",
+    "dcb67b463d7028aec93b28f1e0d0a7bd71b1240be80fdbf6d7d943aa06aaee40"
+  ],
+  "scope": "Eight cumulative stage fixtures executed in pinned JavaScript with SHA-256 adapter (two known-answer tests), then reconstructed in native Python. Distinct branches tested in local temporary directories with trusted synthetic approval. Floating-point normalization, arbitrary JSON canonicalization, malformed Unicode, full cross-language admission parity, independent custody and physical crash safety not qualified.",
+  "authority": "HOLD"
+}
