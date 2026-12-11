@@ -1,0 +1,137 @@
+{
+  "phase": "RSI-010",
+  "passed": 23,
+  "fixtures": [
+    {
+      "name": "integer",
+      "receipt": {
+        "raw_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "canonical_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "canonical": "31"
+      }
+    },
+    {
+      "name": "decimal",
+      "receipt": {
+        "raw_sha256": "3cae67a480a375359869d8b9bff239f8af5f08bef645d3d86747f1223c71357b",
+        "canonical_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "canonical": "31"
+      }
+    },
+    {
+      "name": "exponent",
+      "receipt": {
+        "raw_sha256": "0eb7293426e97aa0c1f51e1074a9e3187ae13ec5d9fa8b71d3bf136e0afe1ebe",
+        "canonical_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "canonical": "31"
+      }
+    },
+    {
+      "name": "negative zero",
+      "receipt": {
+        "raw_sha256": "c26617c7ccbcaa6631b45d851b8cf56e21d2ca624bdb1193afdbd4b560702cec",
+        "canonical_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "canonical": "30"
+      }
+    },
+    {
+      "name": "rounded fraction",
+      "receipt": null
+    },
+    {
+      "name": "underflow",
+      "receipt": null
+    },
+    {
+      "name": "unsafe",
+      "receipt": null
+    },
+    {
+      "name": "safe max",
+      "receipt": {
+        "raw_sha256": "a4fd9fc2323027471b13afa7731837f3bca9784c0391b60a4b50e0b0ede0f298",
+        "canonical_sha256": "f40b423c2dd95ff2b2f027e22208f438cf7242862e5e746860e697308c9add26",
+        "canonical": "39303037313939323534373430393931"
+      }
+    },
+    {
+      "name": "safe min",
+      "receipt": {
+        "raw_sha256": "4c933a456bb8f2e9894b2d0b26480439cd72d52fb8a27cbf8fd7f323f22c7815",
+        "canonical_sha256": "4c933a456bb8f2e9894b2d0b26480439cd72d52fb8a27cbf8fd7f323f22c7815",
+        "canonical": "2d39303037313939323534373430393931"
+      }
+    },
+    {
+      "name": "duplicate",
+      "receipt": null
+    },
+    {
+      "name": "nested duplicate",
+      "receipt": null
+    },
+    {
+      "name": "escaped duplicate",
+      "receipt": null
+    },
+    {
+      "name": "order",
+      "receipt": {
+        "raw_sha256": "c5c2b1fdd0d4a83cda3ff79c9c74f2c72e2a92920afda20bcafc90c1a72f86a9",
+        "canonical_sha256": "c2985c5ba6f7d2a55e768f92490ca09388e95bc4cccb9fdf11b15f4d42f93e73",
+        "canonical": "7b2261223a322c227a223a317d"
+      }
+    },
+    {
+      "name": "nonfinite",
+      "receipt": null
+    },
+    {
+      "name": "surrogate",
+      "receipt": null
+    },
+    {
+      "name": "invalid UTF8",
+      "receipt": null
+    },
+    {
+      "name": "depth",
+      "receipt": null
+    },
+    {
+      "name": "capacity",
+      "receipt": null
+    },
+    {
+      "name": "huge exponent",
+      "receipt": null
+    },
+    {
+      "name": "nonascii key",
+      "receipt": null
+    },
+    {
+      "name": "zero exponent",
+      "receipt": {
+        "raw_sha256": "a3018628368e4ac8dfcf0a2bf728c556e85af469fca5f3233c90c8304f016709",
+        "canonical_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "canonical": "30"
+      }
+    },
+    {
+      "name": "unicode",
+      "receipt": {
+        "raw_sha256": "5120b0dbdd5539f03b48389a6740c87aa497758ca96b3d69165453c9e01f3235",
+        "canonical_sha256": "5120b0dbdd5539f03b48389a6740c87aa497758ca96b3d69165453c9e01f3235",
+        "canonical": "22c3a9f09f988022"
+      }
+    }
+  ],
+  "source_commits": [
+    "bcb8273aa46e9f0a9c9c2d8c8bca67468161a247",
+    "6fe6ae0ddcf7a45a64bc6690a5fcb6291b846b85",
+    "56274e2d3be12f63a4f4d1e33461ad2ea8370956"
+  ],
+  "scope": "22 inherited raw fixtures plus distinct raw commitment assertion; 9 accepted and 13 rejected. Native Python and Node.js. Rejection reason parity, exhaustive grammar and resource parity, raw-byte durable retention, ledger migration and independent custody unverified.",
+  "authority": "HOLD"
+}
