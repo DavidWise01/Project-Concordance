@@ -1,0 +1,118 @@
+{
+  "phase": "RSI-008-R",
+  "passed": 17,
+  "results": [
+    {
+      "name": "integer",
+      "input": "1",
+      "canonical": "1",
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "name": "decimal",
+      "input": "1.0",
+      "canonical": "1",
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "name": "exponent",
+      "input": "1e0",
+      "canonical": "1",
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "name": "negative zero",
+      "input": "-0.0",
+      "canonical": "0",
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    {
+      "name": "safe max",
+      "input": "9007199254740991",
+      "canonical": "9007199254740991",
+      "sha256": "f40b423c2dd95ff2b2f027e22208f438cf7242862e5e746860e697308c9add26"
+    },
+    {
+      "name": "safe min",
+      "input": "-9007199254740991",
+      "canonical": "-9007199254740991",
+      "sha256": "4c933a456bb8f2e9894b2d0b26480439cd72d52fb8a27cbf8fd7f323f22c7815"
+    },
+    {
+      "name": "unsafe",
+      "input": "9007199254740992",
+      "canonical": null,
+      "sha256": null
+    },
+    {
+      "name": "fraction",
+      "input": "0.5",
+      "canonical": null,
+      "sha256": null
+    },
+    {
+      "name": "overflow",
+      "input": "1e999",
+      "canonical": null,
+      "sha256": null
+    },
+    {
+      "name": "keys",
+      "input": "{\"z\":1,\"a\":2}",
+      "canonical": "{\"a\":2,\"z\":1}",
+      "sha256": "c2985c5ba6f7d2a55e768f92490ca09388e95bc4cccb9fdf11b15f4d42f93e73"
+    },
+    {
+      "name": "numeric keys",
+      "input": "{\"2\":2,\"10\":10}",
+      "canonical": "{\"10\":10,\"2\":2}",
+      "sha256": "5355e5c9c48ddb40379a8a11e74e08cf4c2a364f10bf4b2324e32d5d20489385"
+    },
+    {
+      "name": "unicode",
+      "input": "\"é😀\"",
+      "canonical": "\"é😀\"",
+      "sha256": "5120b0dbdd5539f03b48389a6740c87aa497758ca96b3d69165453c9e01f3235"
+    },
+    {
+      "name": "lone surrogate",
+      "input": "\"\\ud800\"",
+      "canonical": null,
+      "sha256": null
+    },
+    {
+      "name": "unicode key",
+      "input": "{\"é\":1}",
+      "canonical": null,
+      "sha256": null
+    },
+    {
+      "name": "nested",
+      "input": "[true,null,{\"b\":-0.0,\"a\":1e0}]",
+      "canonical": "[true,null,{\"a\":1,\"b\":0}]",
+      "sha256": "cdac2245d774d614fa1eecbd5e25ade23cc7bd665227a5e92a796389ae6d17fa"
+    },
+    {
+      "name": "depth",
+      "input": "[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[0]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]",
+      "canonical": null,
+      "sha256": null
+    },
+    {
+      "name": "control",
+      "input": "\"\\u0000\\n\"",
+      "canonical": "\"\\u0000\\n\"",
+      "sha256": "b947ec2e1408ff395f63b10d88ed91504f32ec7b09b68751f92aaa75341f194d"
+    }
+  ],
+  "scope": "Restricted canonicalization of parsed JSON only; integral safe numbers, ASCII keys, scalar Unicode, depth 32. Duplicate raw keys and pre-parse rounding not qualified. Not integrated into ledger.",
+  "runtime": {
+    "python": "3.13.5",
+    "node": "22.16.0"
+  },
+  "source_commits": [
+    "3ec30355e7e1bccf8695d63d00088a5506c17f61",
+    "297262d50186c6a9850af1fadf1ed563ad5a5367",
+    "9ef170cee7845fdec81fb29e837cc012d18e1849"
+  ]
+}
