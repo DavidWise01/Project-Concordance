@@ -1,0 +1,195 @@
+{
+  "phase": "RSI-004-R",
+  "baseline": "95c62871d60e2b16e037d32639048dfa32bc6942",
+  "source_commit": "11f7142f06ccecbdf2ebccdb2264e029fe83f957",
+  "tests": [
+    "stage first",
+    "admit first",
+    "historical approval replay and reject regression",
+    "stage pending successor",
+    "exact restart",
+    "preview isolation",
+    "pending survives",
+    "accepted id survives",
+    "rejected id survives",
+    "rollback",
+    "stale checkpoint",
+    "wrong pin",
+    "event deletion",
+    "history alteration",
+    "approval alteration",
+    "rehashed inconsistent result diagnostics",
+    "authorization denial survives",
+    "fresh authorization required after restart",
+    "reentrant admission blocked",
+    "exception retains prior checkpoint",
+    "export isolation",
+    "input capacity"
+  ],
+  "passed": 22,
+  "known_answer_tests": 2,
+  "checkpoint": {
+    "version": "RSI-004/v1",
+    "events": [
+      [
+        "stage",
+        {
+          "id": "a",
+          "identity": "Concordance/RSI/v1",
+          "previous": "3912ae0586daa5a5240721131f151d3b07921c857430bd3c564c74dd34eb61b2",
+          "weights": [
+            32,
+            33,
+            35
+          ]
+        },
+        "STAGED"
+      ],
+      [
+        "admit",
+        [
+          "a",
+          true
+        ],
+        "ADMITTED"
+      ],
+      [
+        "stage",
+        {
+          "id": "bad",
+          "identity": "Concordance/RSI/v1",
+          "previous": "0401cffe8ce87d3d2f1ae12c3ddfb8c1e0c6e53aa1f802baedbc53f967e4e354",
+          "weights": [
+            31,
+            33,
+            36
+          ]
+        },
+        "STAGED"
+      ],
+      [
+        "admit",
+        [
+          "bad",
+          false
+        ],
+        "HOLD: regression"
+      ],
+      [
+        "stage",
+        {
+          "id": "b",
+          "identity": "Concordance/RSI/v1",
+          "previous": "0401cffe8ce87d3d2f1ae12c3ddfb8c1e0c6e53aa1f802baedbc53f967e4e354",
+          "weights": [
+            32,
+            32,
+            36
+          ]
+        },
+        "STAGED"
+      ],
+      [
+        "admit",
+        [
+          "b",
+          true
+        ],
+        "ADMITTED"
+      ],
+      [
+        "stage",
+        {
+          "id": "a",
+          "identity": "Concordance/RSI/v1",
+          "previous": "00bdb34f2209f80dba084277c953f56900a9a20598c9e3a015cc02c82aa50cb0",
+          "weights": [
+            32,
+            33,
+            35
+          ]
+        },
+        "HOLD: proposal identity"
+      ],
+      [
+        "stage",
+        {
+          "id": "bad",
+          "identity": "Concordance/RSI/v1",
+          "previous": "00bdb34f2209f80dba084277c953f56900a9a20598c9e3a015cc02c82aa50cb0",
+          "weights": [
+            32,
+            33,
+            35
+          ]
+        },
+        "HOLD: proposal identity"
+      ]
+    ],
+    "history": [
+      {
+        "payload": [
+          "RSI-003/v1",
+          "Concordance/RSI/v1",
+          0,
+          null,
+          [
+            33,
+            33,
+            34
+          ],
+          [
+            16,
+            12,
+            6
+          ],
+          null
+        ],
+        "hash": "3912ae0586daa5a5240721131f151d3b07921c857430bd3c564c74dd34eb61b2"
+      },
+      {
+        "payload": [
+          "RSI-003/v1",
+          "Concordance/RSI/v1",
+          1,
+          "3912ae0586daa5a5240721131f151d3b07921c857430bd3c564c74dd34eb61b2",
+          [
+            32,
+            33,
+            35
+          ],
+          [
+            14,
+            10,
+            6
+          ],
+          "a"
+        ],
+        "hash": "0401cffe8ce87d3d2f1ae12c3ddfb8c1e0c6e53aa1f802baedbc53f967e4e354"
+      },
+      {
+        "payload": [
+          "RSI-003/v1",
+          "Concordance/RSI/v1",
+          2,
+          "0401cffe8ce87d3d2f1ae12c3ddfb8c1e0c6e53aa1f802baedbc53f967e4e354",
+          [
+            32,
+            32,
+            36
+          ],
+          [
+            14,
+            8,
+            6
+          ],
+          "b"
+        ],
+        "hash": "00bdb34f2209f80dba084277c953f56900a9a20598c9e3a015cc02c82aa50cb0"
+      }
+    ],
+    "tip": "b47034afabdb3e45792b1ad05cdab618d9c1571cf31b90ceb388d88fde1a4500"
+  },
+  "scope": "Serialized in-memory restart simulation, trusted digest and authorization callbacks, caller-retained checkpoint. No filesystem persistence, atomic write, signed authority or independent custody verified. Historical approval flags replayed only within supplied checkpoint.",
+  "authority": "HOLD"
+}
