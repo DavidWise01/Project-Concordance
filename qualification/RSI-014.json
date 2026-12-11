@@ -1,0 +1,43 @@
+{
+  "phase": "RSI-014",
+  "passed": 13,
+  "tests": [
+    "ancestral order",
+    "orphan classification",
+    "orphan preservation",
+    "deterministic inventory",
+    "exact byte budget",
+    "byte overflow",
+    "entry overflow",
+    "missing retained pin",
+    "missing ancestor",
+    "corrupt orphan",
+    "symlink orphan",
+    "unknown entry",
+    "restored inventory"
+  ],
+  "inventory": {
+    "payload": [
+      "RSI-014/v1",
+      "e4ec03351570484575da3ccc99438bb97ce070dda2a5d04d666aa902e4348262",
+      [
+        "7ef7ea33e09cca5d40082823f423f825597920393cbfff7b440c7c9c193a061d",
+        "60b93cff11a10c6eb35bf7c96fd31ab0bebf2b4239170fe9834d472183734632",
+        "e4ec03351570484575da3ccc99438bb97ce070dda2a5d04d666aa902e4348262"
+      ],
+      [
+        "a95a05c7ce5a71f90d8a1ab1bf18169ba2e0d3fadd6f286740fdc248e58faadb",
+        "b8aa3eb0e7d1a6257defdc423b930b9a30aff266b9f5e0be21e181da3f3c28da"
+      ],
+      1558
+    ],
+    "tip": "9d4d027be4982188b687183d4c538214f23ad0bb6ea57b56326482c9294bae91"
+  },
+  "source_commits": [
+    "1a4910b1a492de1f2bc13917016faaaf7dc76e54",
+    "94f315fc239121018f0487b225841ba7e55204c2"
+  ],
+  "dependencies": "PYTHONPATH=architecture/rsi-011 python architecture/rsi-014/test.py",
+  "scope": "Temporary filesystem tests, read-only inventory, caller-supplied retained pin. Orphans individually verified, not full orphan ancestry. No concurrent snapshot guarantee, permanent storage, independent authority or physical crash qualification.",
+  "authority": "HOLD"
+}
