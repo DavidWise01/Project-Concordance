@@ -1,0 +1,74 @@
+{
+  "phase": "RSI-012",
+  "passed": 12,
+  "results": [
+    {
+      "name": "original",
+      "restored": [
+        "31",
+        "312e303030"
+      ]
+    },
+    {
+      "name": "extension",
+      "restored": [
+        "31",
+        "312e303030",
+        "32"
+      ]
+    },
+    {
+      "name": "missing first",
+      "restored": null
+    },
+    {
+      "name": "reorder",
+      "restored": null
+    },
+    {
+      "name": "truncate",
+      "restored": null
+    },
+    {
+      "name": "competing",
+      "restored": null
+    },
+    {
+      "name": "equivalent substitution",
+      "restored": null
+    },
+    {
+      "name": "canonical substitution",
+      "restored": null
+    },
+    {
+      "name": "wrong pin",
+      "restored": null
+    },
+    {
+      "name": "empty",
+      "restored": null
+    },
+    {
+      "name": "duplicate",
+      "restored": null
+    },
+    {
+      "name": "missing middle",
+      "restored": null
+    }
+  ],
+  "retained_tip": "60b93cff11a10c6eb35bf7c96fd31ab0bebf2b4239170fe9834d472183734632",
+  "extension_tip": "e4ec03351570484575da3ccc99438bb97ce070dda2a5d04d666aa902e4348262",
+  "source_commits": [
+    "28839fe43bc3e856658d4affbdaf7129311cf422",
+    "d411441969062400e129ea507e87d78759bd2bda",
+    "548d3bac1f7ae0856d11152c8b3694dd0ea0ef0a",
+    "39c48d54f06c003b3f2d98d663556b572246bb36",
+    "483fa5b949a25d667d5539d323a27e6750d3cf97",
+    "d57b206a79ba604c3d2a8d01ce73e95e4edd6404",
+    "166928ff4ae8c83e865dafc6b1de6738d8533121"
+  ],
+  "scope": "Native Python and Node.js, 12 fixed fixtures. Caller supplies trusted checkpoint. Extension synthetic, not authoritative. Full malformed-envelope parity, independent custody, total byte budget and disk traversal unverified.",
+  "authority": "HOLD"
+}
