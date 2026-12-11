@@ -1,0 +1,25 @@
+{
+  "phase": "RSI-006",
+  "source_commit": "631a499f9d12d740790db107c4e37379c6233c55",
+  "baseline": "edfcbeab6b1aec986dc32c510a9647236f3cbe75",
+  "tests": [
+    "pinned semantic replay",
+    "successor semantic replay",
+    "rehashed semantic forgery",
+    "invalid path",
+    "authorization denial",
+    "interrupted advancement",
+    "old pin retained",
+    "orphan successor valid",
+    "fresh authorization on retry",
+    "authorized advancement",
+    "restart restore",
+    "stale competing successor",
+    "old receipt unchanged",
+    "rollback"
+  ],
+  "passed": 14,
+  "tip": "26af3442ad560f0a5c5ad92325fb12be3667ab6090c7c8e1ea184c817d31427c",
+  "scope": "Native Python temporary directories, separate local witness directory and cooperative file lock. Controlled exception before pin replacement, not process kill or power loss. Two pinned fixtures replayed using Python semantic port; exhaustive JS parity, actual distinct competing branch test, signed authorization, independent custody and hostile filesystem hardening not verified.",
+  "authority": "HOLD"
+}
