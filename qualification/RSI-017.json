@@ -1,0 +1,26 @@
+{
+  "phase": "RSI-017",
+  "passed": 12,
+  "tests": [
+    "authentic",
+    "category",
+    "depth",
+    "terminal",
+    "bytes",
+    "omission",
+    "duplicate",
+    "order",
+    "forged predecessor",
+    "stale pin",
+    "determinism",
+    "nonmutation"
+  ],
+  "transition_tip": "09cd8598c1e8e4ecf5ccbbb00046a3fb0892f4be7afd45ea312309357bcbe1f3",
+  "source_commits": [
+    "fe7c795b795dc35c63ed80621e2be66e94808868",
+    "99c91b38620fe1bd561e576359ae15b622cea9b2"
+  ],
+  "scope": "Executed native Python with two temporary filesystem roots. Reuses RSI-015 classifier, not an independent implementation. Caller supplies retained and expected pins. No concurrent snapshot, independent witness or durable transition admission.",
+  "dependencies": "PYTHONPATH=architecture/rsi-011:architecture/rsi-015:architecture/rsi-016 python architecture/rsi-017/test.py",
+  "authority": "HOLD"
+}
