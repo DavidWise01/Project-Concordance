@@ -1,0 +1,52 @@
+{
+  "phase": "RSI-011",
+  "passed": 17,
+  "tests": [
+    "original bytes",
+    "equivalent meaning distinct raw",
+    "raw hash substitution",
+    "canonical hash substitution",
+    "equivalent raw substitution",
+    "canonical byte substitution",
+    "predecessor substitution",
+    "reissued equivalent under old pin",
+    "missing original",
+    "invalid pin",
+    "filesystem restoration",
+    "interrupted publication",
+    "predecessor retained",
+    "successor restored",
+    "duplicate publication",
+    "missing receipt",
+    "noncanonical stored bytes"
+  ],
+  "first": {
+    "payload": [
+      "RSI-011/v1",
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "31",
+      "31"
+    ],
+    "tip": "7ef7ea33e09cca5d40082823f423f825597920393cbfff7b440c7c9c193a061d"
+  },
+  "second": {
+    "payload": [
+      "RSI-011/v1",
+      "7ef7ea33e09cca5d40082823f423f825597920393cbfff7b440c7c9c193a061d",
+      "3cae67a480a375359869d8b9bff239f8af5f08bef645d3d86747f1223c71357b",
+      "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "312e303030",
+      "31"
+    ],
+    "tip": "60b93cff11a10c6eb35bf7c96fd31ab0bebf2b4239170fe9834d472183734632"
+  },
+  "source_commits": [
+    "18d9727aa7c561d4d55ddfe12fa5b031b4a848b4",
+    "193c88a2d4ffa9a71f05168778b2173114f7de9f",
+    "268bf401bcfc10cb3ae2fdec4e778b9397e313ba"
+  ],
+  "scope": "Native Python temporary files; controlled exception before publication, not process termination. Caller supplies trusted pin and predecessor. No full-chain or independent custody, cross-language receipt verification, ledger integration or power-loss durability. Temporary test storage removed after tests.",
+  "authority": "HOLD"
+}
