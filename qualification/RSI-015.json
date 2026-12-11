@@ -1,0 +1,76 @@
+{
+  "phase": "RSI-015",
+  "passed": 13,
+  "tests": [
+    "ancestry",
+    "competing",
+    "deep competing",
+    "detached",
+    "deep detached",
+    "continuation",
+    "alternate genesis",
+    "preservation",
+    "determinism",
+    "capacity",
+    "bytes",
+    "corruption",
+    "restoration"
+  ],
+  "inventory": {
+    "payload": [
+      "RSI-015/v1",
+      "2fb178c92a55b43fefb5ecff6c690a144905eb4d84eace1ce86f9e64cda7ad86",
+      [
+        "7ef7ea33e09cca5d40082823f423f825597920393cbfff7b440c7c9c193a061d",
+        "2fb178c92a55b43fefb5ecff6c690a144905eb4d84eace1ce86f9e64cda7ad86"
+      ],
+      [
+        [
+          "4418b65ab45af3d2a025a752f43bb110c0a9d408f0b3482252fe644378b6435d",
+          "continuation",
+          "2fb178c92a55b43fefb5ecff6c690a144905eb4d84eace1ce86f9e64cda7ad86",
+          1
+        ],
+        [
+          "75a8d8ded3157b2e4ba8ed97bdb0d4bc007fc8aa1ab6ee26168435f66d5eec78",
+          "detached",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          1
+        ],
+        [
+          "85152adaf31a4035fdf32d8bf83c1565532d8cd55962d1bb9012bc4ba4fd8309",
+          "detached",
+          "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          2
+        ],
+        [
+          "a80199af115a2c4b55d07ab922059e25123e82390f686bb4f5661d200375194d",
+          "competing",
+          "7ef7ea33e09cca5d40082823f423f825597920393cbfff7b440c7c9c193a061d",
+          2
+        ],
+        [
+          "a95a05c7ce5a71f90d8a1ab1bf18169ba2e0d3fadd6f286740fdc248e58faadb",
+          "competing",
+          "7ef7ea33e09cca5d40082823f423f825597920393cbfff7b440c7c9c193a061d",
+          1
+        ],
+        [
+          "c1aca34846f0f7b0520a4b8c42bff41d05dad5d69adb7d2f1c6cc13cd084a1b0",
+          "alternate_genesis",
+          "0000000000000000000000000000000000000000000000000000000000000000",
+          1
+        ]
+      ],
+      2480
+    ],
+    "tip": "b9d4b2e00a59194051db66e3691b1ebb56f2cde4c3b38f1add9193d0e3861233"
+  },
+  "source_commits": [
+    "644c8452da6342253911a0802ecc5c398c95dfe7",
+    "2badf9394b2f877adeb0978399c5adacb1c45ad1"
+  ],
+  "dependencies": "PYTHONPATH=architecture/rsi-011 python architecture/rsi-015/test.py",
+  "scope": "Native Python temporary files, new synthetic fixture, caller-supplied retained pin, no admission. Concurrent snapshot consistency, isolated cycle guard, independent custody and physical crash durability unverified.",
+  "authority": "HOLD"
+}
