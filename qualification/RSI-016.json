@@ -1,0 +1,28 @@
+{
+  "phase": "RSI-016",
+  "passed": 12,
+  "tests": [
+    "detached before",
+    "competing after",
+    "two reclassifications",
+    "one new ancestor",
+    "original bytes preserved",
+    "highwater preserved",
+    "determinism",
+    "stale pin",
+    "rollback",
+    "no-op",
+    "tampered inventory",
+    "changed highwater"
+  ],
+  "before_bytes": 1240,
+  "after_bytes": 1550,
+  "transition_tip": "09cd8598c1e8e4ecf5ccbbb00046a3fb0892f4be7afd45ea312309357bcbe1f3",
+  "source_commits": [
+    "9a7aa943b1d67889dc8e718e1706c3447a3d889a",
+    "63362bedb89e65c0ece6cb88d062ae1f52f14eb8"
+  ],
+  "dependencies": "PYTHONPATH=architecture/rsi-011:architecture/rsi-015 python architecture/rsi-016/test.py",
+  "scope": "Native Python temporary files. Reconcile assumes both inventories originate from trusted verified observations; self-consistent forged classifications not independently rejected. No durable transition store, independent custody or atomic snapshot.",
+  "authority": "HOLD"
+}
