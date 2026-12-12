@@ -1,0 +1,40 @@
+{
+  "phase": "RSI-022",
+  "scope": "recovery of five missing historical receipts; arithmetic and topology reconciliation, not native reexecution",
+  "receipts": 41,
+  "arithmetic_checks": 123,
+  "topology_matches": 41,
+  "archive_sha256": "d81d4d229046bed04c975e53ec4cb4056b61d9f428fce8c27afa685a028700f2",
+  "recovery": [
+    {
+      "index": 33,
+      "commit": "630af2c0af5d17334d4a706e3786a4f11b95296b",
+      "sha256": "83eacbe89141f8268fbcd5898741fa1349d69d5e8236f6b726e7403e58ff3b93",
+      "path": "qualification/RSI-022-range-33.json"
+    },
+    {
+      "index": 34,
+      "commit": "35e88c21fb83015a04e1b9501572949aeca937b5",
+      "sha256": "b01e952ff651b0802882fef075d4ba2e154723dc530a6aa7114620238eb8c7f8",
+      "path": "qualification/RSI-022-range-34.json"
+    },
+    {
+      "index": 35,
+      "commit": "0d3c8036d42bf4b340dc3990754015826415875b",
+      "sha256": "4ef98769bc82c26c8ceb1821ae2970453868263758a1349c37abd8fb99ec84a9",
+      "path": "qualification/RSI-022-range-35.json"
+    },
+    {
+      "index": 36,
+      "commit": "8814ac635c2d65211c559589ac58ab9c74f8c151",
+      "sha256": "e1f59cb117249a22156c562b3dec8cadfcd4768f7f8edbb30fb8cdb68b15419b",
+      "path": "qualification/RSI-022-range-36.json"
+    },
+    {
+      "index": 37,
+      "commit": "933d43bc2aa977fe3b6da93548974982344acc49",
+      "sha256": "23a27436df7740e49e8aff8a0e05cd2d1a404d4512cd64b8091863d7aa1160bb",
+      "path": "qualification/RSI-022-range-37.json"
+    }
+  ]
+}
