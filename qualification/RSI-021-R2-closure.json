@@ -1,0 +1,63 @@
+{
+  "phase": "RSI-021-R2",
+  "nodes": 7,
+  "ranges": 8,
+  "graphs": 40320,
+  "parity": 141120,
+  "detached_rejected": 141120,
+  "no_eligible": 5040,
+  "depths": {
+    "1": 69264,
+    "2": 48860,
+    "3": 18424,
+    "4": 4025,
+    "5": 511,
+    "6": 35,
+    "7": 1
+  },
+  "categories": {
+    "retained": 241128,
+    "alternate_genesis": 282240,
+    "detached": 282240,
+    "continuation": 100008,
+    "competing": 82224
+  },
+  "receipt_positions": 987840,
+  "checkpoint_cases": 282240,
+  "cumulative_reported_rsi": 314353,
+  "sources": [
+    {
+      "range": 0,
+      "sha256": "586697eb88e43814dbcfb891113eb15ce1f144d7c5578cdd912fa960c7fdf3ae"
+    },
+    {
+      "range": 1,
+      "sha256": "9904b3ad8da6602f430bc11d4ba44c7931de66d35029735818a9fe25f5c0aa5b"
+    },
+    {
+      "range": 2,
+      "sha256": "dd80e950d16971fe0d8cbdd1b221c58f107da1a1b4cacc75fc50d9b66d068f8c"
+    },
+    {
+      "range": 3,
+      "sha256": "a3022c04cc9cf61858dc4a999219257d4bf5de6288b6153d1d03b56f3384e55a"
+    },
+    {
+      "range": 4,
+      "sha256": "4be53dfa859870a7b770ab2bd840f292c29cde5eaa87af379e7dc790dda639bd"
+    },
+    {
+      "range": 5,
+      "sha256": "9e9b710e908197d31867139298cad54709b29f10b57f0049dd3fcac1955702c1"
+    },
+    {
+      "range": 6,
+      "sha256": "32ab904f9b570b8e06c803de40a893b031eb07c963d1dc6b7b5da72b0b998949"
+    },
+    {
+      "range": 7,
+      "sha256": "ad0261eb45a2ae58261a3de0e5bcc5d8f1ff56525bf48ad99e7f6a766c0ee61f"
+    }
+  ],
+  "scope": "Range 7 executed in current turn; ranges 0–6 retained local receipts checked for arithmetic and coverage, not reexecuted. Local source hashes are not independent custody. Authority HOLD."
+}
