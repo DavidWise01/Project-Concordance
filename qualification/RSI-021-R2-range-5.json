@@ -1,0 +1,24 @@
+{
+  "phase": "RSI-021-R2",
+  "range": 5,
+  "nodes": 7,
+  "graphs": 5040,
+  "detached_rejected": 22176,
+  "parity": 13104,
+  "no_eligible": 840,
+  "depths": {
+    "1": 6558,
+    "2": 4565,
+    "3": 1646,
+    "4": 306,
+    "5": 28,
+    "6": 1
+  },
+  "categories": {
+    "retained": 21996,
+    "alternate_genesis": 14112,
+    "continuation": 8892,
+    "detached": 40320,
+    "competing": 6408
+  }
+}
