@@ -1,0 +1,19 @@
+{
+  "phase": "RSI-023",
+  "stage": "006A",
+  "partition": 0,
+  "cases": 361,
+  "rejected": 361,
+  "preserved": 361,
+  "population": 26717,
+  "remaining": 26356,
+  "archive_sha256": "0a81a0b127ffbd8671aceebd371da47ffc2a012b55c3c295dd3a96bc43b57416",
+  "topology_sha256": "51709779832331d1dce7772f7a01db027872f9d706a9650ce759427f50aac608",
+  "receipt_sha256": "08e78a44e3c46c0fcd1d831d2d047f62e1d186125003a6c666973c8d2cbe3f5a",
+  "report_sha256": "bd61ec48c5b642a6e9163e60471c1800476aef9c9ec05a477be5327af553afaf",
+  "harness_sha256": "acf4d359b324d95872d079d4156cc8dbe9e141ab9884ab143ee937df33af2d6d",
+  "archive_unchanged": true,
+  "topology_unchanged": true,
+  "new_native_cases": 0,
+  "scope": "Isolated serial prefix fixtures, not crash durability."
+}
