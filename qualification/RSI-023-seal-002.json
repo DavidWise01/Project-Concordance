@@ -1,0 +1,17 @@
+{
+  "phase": "RSI-023",
+  "stage": 2,
+  "archive_sha256": "0a81a0b127ffbd8671aceebd371da47ffc2a012b55c3c295dd3a96bc43b57416",
+  "cases": 226,
+  "accepted": 1,
+  "rejected": 225,
+  "rejection_counts": {
+    "inventory": 147,
+    "manifest": 73,
+    "format": 4,
+    "commitment": 1
+  },
+  "archive_unchanged": true,
+  "new_native_cases": 0,
+  "scope": "Synthetic read-only fixture verification; locally recomputed fixture pins isolate structural checks. Restoration and independent custody not qualified."
+}
