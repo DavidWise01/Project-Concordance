@@ -1,0 +1,14 @@
+{
+  "phase": "RSI-023",
+  "stage": 5,
+  "cases": 288,
+  "rejected": 288,
+  "preserved": 288,
+  "new_receipt_writes": 0,
+  "archive_unchanged": true,
+  "topology_unchanged": true,
+  "new_native_cases": 0,
+  "scope": "Four sampled incomplete prefix lengths per receipt in isolated directories; no actual crash or exhaustive byte-prefix census",
+  "harness_sha256": "3b5c69c28b68402ab63c52107113532719a3eb38c9bc9bf667cd1a62b6ad54ca",
+  "report_sha256": "312830b1478ecbccfe19bb2cece28c50fbad9131833f1c502ea57d7f01d80981"
+}
