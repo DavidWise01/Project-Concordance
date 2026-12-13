@@ -1,0 +1,14 @@
+{
+  "receipts": 51,
+  "archive_sha256": "d0737572ad1b9444d041cd7c76c7366141f82bc9fc6605c32bbd2e95bc18bb68",
+  "arithmetic_checks": 153,
+  "topology_matches": 51,
+  "restored_indices": [
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "scope": "Archive readback and aggregate reconciliation; historical native executions not rerun; archive bytes retained as conversation attachment"
+}
