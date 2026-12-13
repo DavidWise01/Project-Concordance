@@ -1,0 +1,16 @@
+{
+  "phase": "RSI-023",
+  "stage": 3,
+  "cases": 218,
+  "counts": {
+    "empty": 1,
+    "complete": 1,
+    "single_missing": 72,
+    "single_present": 72,
+    "conflict": 72
+  },
+  "restored_files": 5256,
+  "archive_unchanged": true,
+  "new_native_cases": 0,
+  "scope": "Isolated serial restoration; no crash or concurrent-writer qualification"
+}
