@@ -1,0 +1,20 @@
+{
+  "phase": "RSI-023",
+  "stage": 1,
+  "scope": "Read-only aggregate reproduction, not independent native execution or custody",
+  "archive_sha256": "0a81a0b127ffbd8671aceebd371da47ffc2a012b55c3c295dd3a96bc43b57416",
+  "manifest_sha256": "5b726e96c32b3f94b9f1858a04e9667ed393841590082a01d4d09a592b991657",
+  "topology_sha256": "51709779832331d1dce7772f7a01db027872f9d706a9650ce759427f50aac608",
+  "receipts": 72,
+  "entries": 73,
+  "digest_matches": 72,
+  "topology_matches": 72,
+  "arithmetic_checks": 288,
+  "graphs": 362880,
+  "parity": 1451520,
+  "detached_rejected": 1451520,
+  "positions": 11612160,
+  "archive_unchanged": true,
+  "new_native_cases": 0,
+  "authority": "HOLD"
+}
